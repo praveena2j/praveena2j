@@ -10,6 +10,12 @@
                 I'm interested in computer vision, affective computing, deep learning, and multimodal video understanding models. Most of my research revolves around video analytics, weakly supervised learning, facial behavior analysis, and audio-visual fusion. 
               </p>
 
+### Weak supervision for facial analysis
+
+[**Which labels do you have?**](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis) Find papers on facial expressions, action units and pain intensity by the annotations available for training. Our [IEEE TAFFC review](https://doi.org/10.1109/TAFFC.2026.3677128) explains how to compare methods with coarse, incomplete, noisy or indirect labels.
+
+[Offline interactive guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/releases/tag/bibliography-2026-12) · [Benchmark protocols](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/data/benchmarks.csv) · [Printable field guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/guide/field-guide.pdf)
+
 ### Audio–visual emotion recognition
 
 [**GRJCA and HGRJCA**](https://praveena2j.github.io/grjca/) learn when to keep the original face and voice features during fusion. Our team placed second in the 8th ABAW valence–arousal challenge at CVPR Workshops 2025.
