@@ -12,9 +12,9 @@
 
 ### Weak supervision for facial analysis
 
-[**Which labels do you have?**](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis) Find papers on facial expressions, action units and pain intensity by the annotations available for training. Our [IEEE TAFFC review](https://doi.org/10.1109/TAFFC.2026.3677128) explains how to compare methods with coarse, incomplete, noisy or indirect labels.
+[**Which labels do you have?**](https://praveena2j.github.io/weak-supervision/) Find papers on facial expressions, action units and pain intensity by the annotations available for training. Our [IEEE TAFFC review](https://doi.org/10.1109/TAFFC.2026.3677128) explains how to compare methods with coarse, incomplete, noisy or indirect labels.
 
-[Offline interactive guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/releases/tag/bibliography-2026-12) · [Benchmark protocols](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/data/benchmarks.csv) · [Printable field guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/guide/field-guide.pdf)
+[GitHub bibliography](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis) · [Offline guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/releases/tag/bibliography-2026-12) · [Benchmark protocols](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/data/benchmarks.csv) · [Printable field guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/guide/field-guide.pdf)
 
 ### Audio–visual emotion recognition
 
