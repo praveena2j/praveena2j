@@ -8,21 +8,6 @@
               </p>
  <p>
                 I'm interested in computer vision, affective computing, deep learning, and multimodal video understanding models. Most of my research revolves around video analytics, weakly supervised learning, facial behavior analysis, and audio-visual fusion. 
-              </p>
-
-### Weak supervision for facial analysis
-
-[**Which labels do you have?**](https://praveena2j.github.io/weak-supervision/) Find papers on facial expressions, action units and pain intensity by the annotations available for training. Our [IEEE TAFFC review](https://doi.org/10.1109/TAFFC.2026.3677128) explains how to compare methods with coarse, incomplete, noisy or indirect labels.
-
-[GitHub bibliography](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis) · [Offline guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/releases/tag/bibliography-2026-12) · [Benchmark protocols](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/data/benchmarks.csv) · [Printable field guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/guide/field-guide.pdf)
-
-### Audio–visual emotion recognition
-
-[**GRJCA and HGRJCA**](https://praveena2j.github.io/grjca/) learn when to keep the original face and voice features during fusion. Our team placed second in the 8th ABAW valence–arousal challenge at CVPR Workshops 2025.
-
-[Paper](https://doi.org/10.1109/CVPRW67362.2025.00573) · [PyTorch code and CPU example](https://github.com/praveena2j/ABAW8) · [Compare five fusion methods](https://github.com/praveena2j/ABAW8/blob/main/docs/comparison.md)
-
-<p>
 
 <!-- <a href="">
     <img src="https://img.shields.io/badge/Homepage-blue??&style=flat-square&logo=google-chrome&logoColor=white">
